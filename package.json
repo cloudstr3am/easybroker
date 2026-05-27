@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-ai-crm",
+  "version": "1.0.0",
+  "description": "AI agent that lives inside WhatsApp for real estate brokers",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "express": "^4.18.2"
+  }
+}
